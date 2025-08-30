@@ -1,0 +1,14 @@
+Top 5 Most Polarized Movies:
+polarity  neg  neutral  pos  polarized_score
+movie_id                                    
+10891       0        0    4                4
+10016       0        0    4                4
+1002        0        0    4                4
+10024       0        0    4                4
+10042       0        0    4                4
+
+Sentiment Trends Before/After Event (train/test):
+polarity  neg  neutral   pos
+split                       
+test      680       57  1263
+train     650       86  1264
